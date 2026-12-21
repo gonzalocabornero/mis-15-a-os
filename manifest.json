@@ -2,14 +2,16 @@
   "name": "365 PROGRESS",
   "short_name": "365 Progress",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#0b1018",
   "theme_color": "#101722",
   "icons": [
-  {
-    "src": "./icon.png",
-    "sizes": "512x512",
-    "type": "image/png",
-    "purpose": "any"
-  }
-]
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
